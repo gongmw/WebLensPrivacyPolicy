@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebLens Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #e0e0e0;
+      --bg: #fff;
+      --code-bg: #f4f4f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e8e8ea;
+        --muted: #a1a1aa;
+        --border: #3f3f46;
+        --bg: #18181b;
+        --code-bg: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 3rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .lede {
+      margin: 0 0 1rem;
+    }
+    .publisher-block {
+      margin: 1rem 0 1.5rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--code-bg);
+    }
+    .publisher-block p { margin: 0.35rem 0; }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 2rem 0;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      padding-top: 0.25rem;
+    }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 1.5rem 0 0.5rem;
+    }
+    p { margin: 0.75rem 0; }
+    ul { margin: 0.5rem 0 1rem; padding-left: 1.35rem; }
+    li { margin: 0.35rem 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      background: var(--code-bg);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin: 1rem 0;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      font-weight: 600;
+      background: var(--code-bg);
+    }
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover { opacity: 0.85; }
+    .note { color: var(--muted); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>WebLens Privacy Policy</h1>
+    <p class="meta"><strong>Last updated:</strong> April 23, 2026</p>
+
+    <p class="lede">This policy describes how the <strong>WebLens</strong> browser extension (“<strong>Extension</strong>”, “<strong>we</strong>”, “<strong>us</strong>”) handles information when you use it. It is written for the Chrome Web Store and for transparency to users.</p>
+
+    <div class="publisher-block">
+      <p><strong>Publisher:</strong> FengShi</p>
+      <p><strong>Contact (privacy):</strong> <a href="mailto:wind0cloud1@gmail.com">wind0cloud1@gmail.com</a></p>
+      <p><strong>Product:</strong> WebLens — Website &amp; Company Intelligence</p>
+    </div>
+
+    <hr />
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li>WebLens is a <strong>website intelligence and technology-detection</strong> tool. It works on the <strong>page you are viewing</strong> when you use it.</li>
+      <li><strong>We do not sell your data.</strong> We do not use the Extension to run advertising profiles or to track you across unrelated websites in the background.</li>
+      <li>Some features <strong>send the hostname (domain) of the current site, related technical signals, and (when you use those features) license or quota data</strong> to our servers and to third-party APIs so the Extension can work.</li>
+      <li>The Extension may <strong>store</strong> license information, optional activation keys, and <strong>cached</strong> intelligence results on your device using Chrome’s <code>storage</code> API.</li>
+    </ul>
+    <p>If you do not agree with this policy, please do not use the Extension.</p>
+
+    <hr />
+
+    <h2>2. What the Extension does (high level)</h2>
+    <ul>
+      <li>Analyzes the <strong>open webpage</strong> in your browser to detect technologies (e.g. frameworks, scripts) and similar signals, primarily <strong>locally</strong>.</li>
+      <li>Lets you look up <strong>public domain- and company-related</strong> information, such as DNS records, registration (RDAP), archive availability, traffic estimates, contact details found on the public web, and <strong>AI-generated summaries</strong> based on the domain and on-page signals you already allowed the Extension to read.</li>
+    </ul>
+    <p>The Extension is <strong>not</strong> designed to read your emails, your passwords, or the full contents of all pages in the background. Network requests for lookups are made when you use the relevant features (and where caching applies, a prior result may be reused on your device).</p>
+
+    <hr />
+
+    <h2>3. Information the Extension may process</h2>
+
+    <h3>3.1 Information from the current website (client-side)</h3>
+    <p>When you use WebLens on a page, the Extension may read <strong>only what is needed</strong> for its features, for example:</p>
+    <ul>
+      <li><strong>Page URL, hostname, and on-page content signals</strong> used for technology detection and company/SEO-style insights (e.g. scripts, certain HTML patterns, and similar metadata the page already exposes to JavaScript in your browser).</li>
+      <li>For environment detection, <strong>the names of cookies</strong> for the current site may be read (as permitted by the browser) to help infer services in use. We do not use the Extension to collect cookie <strong>values</strong> to sell or to track you for advertising.</li>
+      <li>The <strong>favicon</strong> or similar assets may be read where needed for display.</li>
+    </ul>
+    <p>We do not claim that this is a complete list; it reflects the product’s current design. <strong>You choose when to open or use the Extension on a page.</strong></p>
+
+    <h3>3.2 Information stored on your device (<code>chrome.storage.local</code>)</h3>
+    <p>The Extension may store, on your <strong>local device only</strong> (unless you explicitly export or copy data elsewhere), items such as:</p>
+    <ul>
+      <li><strong>License or activation</strong> data you enter, including subscription status and a <strong>per-installation instance identifier</strong> used to prevent abuse and to enforce quotas.</li>
+      <li><strong>Free / paid usage counters</strong> and monthly usage limits for specific features.</li>
+      <li><strong>Cached</strong> responses for certain lookups (e.g. company “enrich” reports, contact results, or traffic data) to reduce repeat network calls. You can clear Extension data using your browser’s extension settings.</li>
+    </ul>
+
+    <h3>3.3 Information sent to our backend (license and optional proxy)</h3>
+    <p>If you use <strong>paid</strong> or <strong>trial</strong> network features that are routed through our service, the Extension may connect to our license / proxy APIs (for example at <strong><code>https://license.iglead.app</code></strong>) to:</p>
+    <ul>
+      <li><strong>Activate or validate</strong> a license with your <strong>license key</strong> and <strong>instance id</strong>.</li>
+      <li><strong>Proxy requests</strong> to our upstream providers (e.g. AI and contact-lookup services) so we can apply limits and protect API keys. Request bodies may include the <strong>target domain</strong> and model parameters needed to run those features, consistent with the Extension’s purpose.</li>
+    </ul>
+    <p><strong>We do not ask you to create a WebLens account in the Extension for normal use;</strong> the above identifiers are for licensing and service operation.</p>
+
+    <h3>3.4 Information sent to third-party APIs (over HTTPS)</h3>
+    <p>The Extension (or our proxy, where applicable) may contact third parties to retrieve <strong>public</strong> or <strong>aggregated</strong> data. Typically these requests include the <strong>domain name</strong> you are looking up, and may include the <strong>server IP</strong> derived from public DNS, for example:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Purpose</th>
+          <th>Example services (as used by the product)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>DNS resolution</td>
+          <td>Google Public DNS (<code>https://dns.google/</code>)</td>
+        </tr>
+        <tr>
+          <td>IP geolocation</td>
+          <td><code>https://ipwho.is/</code> (IP derived from your lookup, not a separate “track my device” signal)</td>
+        </tr>
+        <tr>
+          <td>Domain registration (RDAP)</td>
+          <td><code>https://rdap.org/</code></td>
+        </tr>
+        <tr>
+          <td>Web archive check</td>
+          <td><code>https://web.archive.org/</code></td>
+        </tr>
+        <tr>
+          <td>Traffic / rank-style estimates</td>
+          <td>Similarweb data endpoints (e.g. <code>https://data.similarweb.com/</code>)</td>
+        </tr>
+        <tr>
+          <td>Company logo</td>
+          <td><code>https://logo.clearbit.com/</code> (logo URL is derived from the domain)</td>
+        </tr>
+        <tr>
+          <td><strong>AI</strong> company/organization overview</td>
+          <td><strong>Perplexity</strong> (<code>https://api.perplexity.ai/</code>) or the same through our <strong>proxy</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Contact</strong> information scraped from the public web for the domain</td>
+          <td>RapidAPI: Website Contacts Scraper, or the same through our <strong>proxy</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Important:</strong> those providers have their own privacy policies. They may log requests (e.g. IP address, timestamp) as part of normal operation of their APIs.</p>
+
+    <h3>3.5 Optional developer / custom configuration</h3>
+    <p>A custom build of the Extension might send AI or contact API requests <strong>directly</strong> to other endpoints (e.g. OpenAI, Deepseek) with keys you configure. That situation is not the default for end users; if you distribute such a build, describe it in your user-facing materials.</p>
+
+    <h3>3.6 What we do <strong>not</strong> do</h3>
+    <ul>
+      <li>We do <strong>not</strong> use the Extension to <strong>collect a list of all websites</strong> you visit for marketing or to sell as “browsing history.”</li>
+      <li>We do <strong>not</strong> intentionally collect special categories of data (e.g. health, precise location beyond what public IP geolocation returns for a <strong>looked-up server IP</strong>).</li>
+    </ul>
+
+    <hr />
+
+    <h2>4. Legal bases (where applicable)</h2>
+    <p>If you are in the European Economic Area, the UK, or similar regions, we rely on <strong>performance of a service you request</strong> (providing the Extension) and, where required, your <strong>consent</strong> (e.g. for optional features or for communications you opt into, if we add them later). <span class="note">[Adjust if your counsel advises a different basis.]</span></p>
+
+    <hr />
+
+    <h2>5. Retention and security</h2>
+    <ul>
+      <li><strong>On-device</strong> data is kept until you remove the Extension, clear site/extension data, or we overwrite caches according to the Extension’s logic.</li>
+      <li><strong>On our servers</strong> (license/proxy), we retain information only as long as needed to provide the service, prevent fraud, and meet legal obligations. <span class="note">[Adjust retention details if your backend policy differs.]</span></li>
+      <li>We use <strong>HTTPS</strong> for network calls where the remote API supports it. No security practice is perfect; we cannot guarantee absolute security.</li>
+    </ul>
+
+    <hr />
+
+    <h2>6. Your choices</h2>
+    <ul>
+      <li>You may <strong>uninstall</strong> the Extension at any time and clear stored data in browser settings.</li>
+      <li>For privacy requests about data held by <strong>us</strong> as the publisher (access, correction, deletion where applicable), contact us at the email above. We may need to verify your request.</li>
+    </ul>
+    <p>If a third party processes data under their own terms (e.g. an AI provider), you may also exercise rights with them under their policy.</p>
+
+    <hr />
+
+    <h2>7. Children</h2>
+    <p>The Extension is not directed to children under 16 (or the age your jurisdiction uses). We do not knowingly ask children for personal data.</p>
+
+    <hr />
+
+    <h2>8. International transfers</h2>
+    <p>We or our service providers may process data in the <strong>United States</strong> and other countries. Where required, we use appropriate safeguards. <span class="note">[Add Standard Contractual Clauses or other mechanisms if you document them.]</span></p>
+
+    <hr />
+
+    <h2>9. Changes</h2>
+    <p>We may update this policy. The “Last updated” date will change. For material changes, we may also provide a notice in the Extension description or in-product where practical.</p>
+
+    <hr />
+
+    <h2>10. Contact</h2>
+    <p>Questions about this policy: <strong><a href="mailto:wind0cloud1@gmail.com">wind0cloud1@gmail.com</a></strong></p>
+    <p class="note">If you are required to name a DPO or EU representative, add them here when applicable.</p>
+  </main>
+</body>
+</html>
